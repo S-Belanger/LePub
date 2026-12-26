@@ -53,6 +53,7 @@
 - Built a headless harness (now `docs/game-audit/2026-12-26/sim/`) and ran 36 bot games.
 - Decision: publish the report as a Claude Doc for the user and a condensed copy in the repository.
 - Decision: push the branch and not open a pull request, because the user asked for a report.
+- The push was refused (see Publication). Fallback files were handed to the user instead.
 
 ## Implementation and evidence
 
@@ -96,8 +97,14 @@
 
 - Current local status / untracked files: see Git history for this commit.
 - Implementation commit: see Git history after committing this record.
-- Push command and actual outcome: recorded in `HANDOFF.md` after the push.
-- Independent remote verification command / SHA / time: recorded in `HANDOFF.md` after the push.
+- Push command and actual outcome: `git push -u origin claude/project-thread-agcudw` at
+  2026-12-26 18:27 UTC. REFUSED, HTTP 403: "Claude doesn't have GitHub access to S-Belanger/LePub
+  for your organization." Nothing was published to GitHub.
+- Independent remote verification command / SHA / time: `git fetch origin
+  claude/project-thread-agcudw` returned "couldn't find remote ref". The branch does not exist on
+  the remote.
+- Fallback: a zip of `docs/game-audit/2026-12-26/` and a `git format-patch` file of the commit were
+  saved to the project's shared files for the user.
 - Remote CI: not checked.
 - Deployment/live asset verification: not performed. Nothing deployable changed.
 - Limits, unfinished work and next step: no human playtest; bots overstate reaction-based survival.

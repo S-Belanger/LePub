@@ -7,7 +7,7 @@
 - Bugs found and NOT fixed (owner to decide): hunter has no route to four wall strips (east x 190 to 192 at y 185 to 193, 233 to 251, 293 to 301; west x 8 to 10 at y 279 to 299); intermittent hunter jam in the lane east of the bar stem; Nazim's spill unreachable; Martine's missed shot can take the last life segment; `alexLastVisitShift` never read; round can be called while the Doe is in the cellar or bathroom.
 - Checks: 11 Node suites pass at 23f31f0. No browser or device check. The harness reuses the runtime setup at the top of `tests/smoke.js`; if that file's layout changes, `sim/runtime.js` throws.
 - Next step: Nazim's decision on the recommendations. Suggested first changes: full-clock shifts with a pass or fail target, a room cap near what one Doe can serve, score saved at run end, then the hunter routing fixes.
-- Push receipt: added below after the push.
+- Push: `git push -u origin claude/project-thread-agcudw` at 2026-12-26 18:27 UTC was REFUSED with HTTP 403 (the Claude GitHub App has no access to S-Belanger/LePub for this organization). Nothing is on the remote. The commit exists only in the cloud session; a zip of the audit folder and a `git format-patch` file were saved to the project files as a fallback. Apply with `git am` on `main` 23f31f0 once access exists, or push the branch again.
 
 ## 2026-10-14 (later) — Bathroom side room added locally
 
