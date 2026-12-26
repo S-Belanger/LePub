@@ -6,6 +6,14 @@ come first. Detailed conversation/prompt journals live in
 [docs/collaboration](docs/collaboration/README.md); current working state lives
 in [HANDOFF.md](HANDOFF.md). All contributors must follow [AGENTS.md](AGENTS.md).
 
+## 2026-12-26: Whole-game design audit (report only, no game code changed)
+
+- **Request (quoted, Nazim):** "Do a complete sweep via Fable 5.2 (via opening a thread) of the whole game, regarding dynamics, point system, and everything (think of anything I might've missed)". Follow-up: "Use subagents just for the easy parts, the more complex utilize Fable on High". Record: [docs/collaboration/2026-12-26-design-audit.md](docs/collaboration/2026-12-26-design-audit.md).
+- **Done (Claude Code, Claude Fable 5.2, cloud session):** read all gameplay logic at `main` 23f31f0; built a headless bot harness on the real game scripts and ran 36 bot games plus floor scans and direct rule tests; wrote the report. Condensed copy: [docs/game-audit/2026-12-26/README.md](docs/game-audit/2026-12-26/README.md). Harness and raw results: [docs/game-audit/2026-12-26/sim](docs/game-audit/2026-12-26/sim/README.md). Full report delivered to Nazim as a Claude Doc.
+- **Main findings:** a run has no ending and the shift target has no stakes; the hunter is beaten by one reflex and is off duty 45 to 82% of the time; forgotten-order penalties dominate from shift 7; the clutch bonus pays more for late service; four wall strips where the hunter has no route; Nazim's spill can never trigger; Martine's missed shot can end a run.
+- **Checked:** all 11 Node suites pass at 23f31f0 (9 runs, by subagent). No browser, phone or human playtest. `game.js`, `src/`, `tests/`, `tools/` and assets are untouched.
+- **Publication:** branch `claude/project-thread-agcudw`; see `HANDOFF.md` for the push receipt. No pull request opened.
+
 ## 2026-10-16 — Ian's lines replaced (local, uncommitted)
 
 - **Request (quoted):** Ian's sentences become "Les petits garcons...", "Joanie, elle est blonde", "Vous etes chinois, vous aimez la Saporo". `IAN_LINES` in `game.js` now holds exactly these three (no accents: pixel font). Not run in the browser.

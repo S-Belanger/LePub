@@ -1,5 +1,14 @@
 # LePub durable handoff
 
+## 2026-12-26 18:30 UTC: design audit added on a branch (report only)
+
+- Branch `claude/project-thread-agcudw`, created from `main` 23f31f0 (clean clone, equal to `origin/main`). No game code changed.
+- Nazim asked for a complete sweep of the game's dynamics and point system. Result: [docs/game-audit/2026-12-26/README.md](docs/game-audit/2026-12-26/README.md), harness in `docs/game-audit/2026-12-26/sim/`, journal in `docs/collaboration/2026-12-26-design-audit.md`.
+- Bugs found and NOT fixed (owner to decide): hunter has no route to four wall strips (east x 190 to 192 at y 185 to 193, 233 to 251, 293 to 301; west x 8 to 10 at y 279 to 299); intermittent hunter jam in the lane east of the bar stem; Nazim's spill unreachable; Martine's missed shot can take the last life segment; `alexLastVisitShift` never read; round can be called while the Doe is in the cellar or bathroom.
+- Checks: 11 Node suites pass at 23f31f0. No browser or device check. The harness reuses the runtime setup at the top of `tests/smoke.js`; if that file's layout changes, `sim/runtime.js` throws.
+- Next step: Nazim's decision on the recommendations. Suggested first changes: full-clock shifts with a pass or fail target, a room cap near what one Doe can serve, score saved at run end, then the hunter routing fixes.
+- Push receipt: added below after the push.
+
 ## 2026-10-14 (later) — Bathroom side room added locally
 
 - Branch main, HEAD 9efdf76, uncommitted. User asked for the bathroom as a cellar-like side room (3 urinals left, door bottom left, toilet booth top right, sink along the right wall to the booth, white tiles with rotated black corner tiles, black tile walls); then added a futuristic hand dryer between sink and booth.
