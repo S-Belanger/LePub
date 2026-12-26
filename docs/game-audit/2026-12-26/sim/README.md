@@ -37,7 +37,12 @@ node nooks.js 1 15            # shift, seconds per dynamic trial
 node jam2.js 1                # shift
 ```
 
-A 25 minute game takes about one minute of CPU. `nooks.js` takes several minutes.
+A 25 minute game takes about one minute of CPU.
+
+`nooks.js` was stopped after 20 minutes without finishing during the audit, so no result from it is
+in `results/` and the report does not rely on it. The four wall nooks in the report come from
+`walls.js` plus dynamic confirmation with `jam.js`. An interior pass at 2 px that does not depend on
+the route planner is therefore still open; the 4 px scan (`scan3.js`) found no interior nook.
 
 ## Limits
 

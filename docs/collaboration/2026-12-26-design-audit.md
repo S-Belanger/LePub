@@ -77,7 +77,8 @@
   - E1 seed 12: the bot wedged itself against the east wall and stopped serving. Excluded from
     scores. It led to finding a third hunter-proof nook.
   - The 4 px floor scan filtered spots by the route planner, which hides nooks the Doe can only
-    slide into. `nooks.js` replaces that filter with a physical flood fill.
+    slide into. `nooks.js` replaces that filter with a physical flood fill, but it was stopped
+    after 20 minutes without finishing. The wall nooks were listed with `walls.js` instead.
 - Source/provenance/prompt records: no image tools used. No external prompts beyond the subagent
   briefs summarised above.
 - Evidence captures/reports: `docs/game-audit/2026-12-26/sim/results/`.
