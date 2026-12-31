@@ -8,6 +8,7 @@
 - Checks: 11 Node suites pass at 23f31f0. No browser or device check. The harness reuses the runtime setup at the top of `tests/smoke.js`; if that file's layout changes, `sim/runtime.js` throws.
 - Next step: Nazim's decision on the recommendations. Suggested first changes: full-clock shifts with a pass or fail target, a room cap near what one Doe can serve, score saved at run end, then the hunter routing fixes.
 - Push: `git push -u origin claude/project-thread-agcudw` at 2026-12-26 18:27 UTC was REFUSED with HTTP 403 (the Claude GitHub App has no access to S-Belanger/LePub for this organization). Nothing is on the remote. The commit exists only in the cloud session; a zip of the audit folder and a `git format-patch` file were saved to the project files as a fallback. Apply with `git am` on `main` 23f31f0 once access exists, or push the branch again.
+- Push receipt, 2026-12-31 18:50 UTC: after the repository owner installed the Claude GitHub App (reported by Nazim: "He said it's done"), the same push succeeded as a new branch. `git fetch origin claude/project-thread-agcudw` then showed remote SHA c7acc1f321128376954fd08b9b08fd091ba71999, equal to local HEAD. `origin/main` was still 23f31f0. No pull request opened. Remote CI not checked. This receipt is one commit after that SHA; see Git history.
 
 ## 2026-10-14 (later) — Bathroom side room added locally
 

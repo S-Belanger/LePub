@@ -55,6 +55,22 @@
 - Decision: push the branch and not open a pull request, because the user asked for a report.
 - The push was refused (see Publication). Fallback files were handed to the user instead.
 
+### 2026-12-26 18:45 UTC: Nazim: screenshot, no text
+
+- Summary: a screenshot of the GitHub connector page showing the account connected and the Claude
+  GitHub App installed on his personal account only.
+- Action taken and why: retried the push (refused again, HTTP 403) and explained that the app must
+  be installed on the account that owns the repository. Offered three routes: owner installs the
+  app, push to a fork, or apply the patch by hand.
+
+### 2026-12-31 18:50 UTC: Nazim: update (exact quotation)
+
+- Exact text: "He said it's done"
+- Action taken and why: read as the repository owner having installed the app. Pushed the branch.
+- Result: push accepted as a new branch. Remote verified at
+  c7acc1f321128376954fd08b9b08fd091ba71999 by `git fetch origin claude/project-thread-agcudw`,
+  equal to local HEAD. `origin/main` unchanged at 23f31f0. No pull request opened.
+
 ## Implementation and evidence
 
 - Files changed and purpose:

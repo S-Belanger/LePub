@@ -13,6 +13,7 @@ in [HANDOFF.md](HANDOFF.md). All contributors must follow [AGENTS.md](AGENTS.md)
 - **Main findings:** a run has no ending and the shift target has no stakes; the hunter is beaten by one reflex and is off duty 45 to 82% of the time; forgotten-order penalties dominate from shift 7; the clutch bonus pays more for late service; four wall strips where the hunter has no route; Nazim's spill can never trigger; Martine's missed shot can end a run.
 - **Checked:** all 11 Node suites pass at 23f31f0 (9 runs, by subagent). No browser, phone or human playtest. `game.js`, `src/`, `tests/`, `tools/` and assets are untouched.
 - **Publication:** committed on local branch `claude/project-thread-agcudw`. The push was refused with HTTP 403 (no GitHub App access to the repository), so nothing is on the remote as of 2026-12-26 18:27 UTC. See `HANDOFF.md`. No pull request opened.
+- **Receipt, 2026-12-31 18:50 UTC:** push succeeded once the owner had installed the Claude GitHub App. Remote branch `claude/project-thread-agcudw` verified at c7acc1f, equal to local HEAD at that time. Still no pull request.
 
 ## 2026-10-16 — Ian's lines replaced (local, uncommitted)
 
